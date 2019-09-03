@@ -1,0 +1,41 @@
+ 
+  <div id="fullpage">
+        
+
+
+        <!--介绍1-->
+        <div class="jieshao1 section soft">
+            <div class="jieshao-left box">
+                
+                <img  class="item2" src="https://github.com/ddxuqinming/safenote/blob/master/home.png" />
+            </div>
+
+
+            <div class="jieshao-right">
+
+                <p class="title" style="color:#fff">安全加密记事本</p>
+                <div class="detail">
+                    <p  style="color:#fff">数据本地存储，你的秘密你做主 </p>
+                    <p  style="color:#fff">数据加密处理，安全更有保障 </p>
+                    <p  style="color:#fff">功能简单，只为您的安全考虑</p>
+                    <p  style="color:#fff">日记、银行卡、图片都可以储存</p>
+                   
+                </div>
+
+            </div>
+            <div style="clear: both"></div>
+        </div>
+ 
+        <!--底部-->
+        <div class=" section " >
+            <footer class="text-center tolink">
+                         
+                       
+                        联系QQ： 838472656
+                     
+                         <div class="linkout" style="padding-left:55px;">问题反馈: samsun@163.com</div>
+                    
+            </footer>
+
+        </div>
+    </div>
